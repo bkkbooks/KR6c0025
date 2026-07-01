@@ -1,0 +1,45 @@
+canonical_identifier: bkk:krp/KR6c0025/v1
+canonical_location: https://kanripo.org/bkk/KR6c0025/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 金剛般若波羅蜜經
+  identifiers:
+    alt_id:
+    - T08n0236b
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T08/T08n0236b.xml
+    old_id: T08n0236b
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 宮
+  label: 宮
+  source_xml_id: wit1
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0025_000.yaml, hash: 'sha256:9693af27983e2ea30a6fc43eb6aa846a132c8df2dc4df9691b433db2da1bb49f'}
+  - {seq: 1, filename: KR6c0025_001.yaml, hash: 'sha256:4262e1050f367bbf5df5fdd6e05058e685a3bbe79cf865f0428f2715bd5a32ce'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6c0025_001.markers.yaml, hash: 'sha256:b8161f9908147e4dc54c2de0fb44f35fcc14e8b084493fb3d3623c858ae05c48'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6c0025_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 6458
+  label: 金剛般若波羅蜜經
+  type: juan
+  level: 1
+hash: sha256:7e4181d10be3d0c8a1d470fc6160d002ded8456621c3b9f605dcc5165cf6ca1d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
