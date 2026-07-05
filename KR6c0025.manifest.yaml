@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6c0025_000.yaml, hash: 'sha256:9693af27983e2ea30a6fc43eb6aa846a132c8df2dc4df9691b433db2da1bb49f'}
-  - {seq: 1, filename: KR6c0025_001.yaml, hash: 'sha256:4262e1050f367bbf5df5fdd6e05058e685a3bbe79cf865f0428f2715bd5a32ce'}
+  - {seq: 1, filename: KR6c0025_001.yaml, hash: 'sha256:a9da55f8cc966c2b71e0526212618503bf2a152af73d9b9eb03edf520a5d159c'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6c0025_001.markers.yaml, hash: 'sha256:b8161f9908147e4dc54c2de0fb44f35fcc14e8b084493fb3d3623c858ae05c48'}
+  - {seq: 0, role: markers, filename: assets/KR6c0025_000.markers.yaml, hash: 'sha256:33720bbb025e92d9617e8953c1a997bf9782281022980e652d29776f730cd7a6'}
+  - {seq: 1, role: markers, filename: assets/KR6c0025_001.markers.yaml, hash: 'sha256:37b627cbabbca535245d1c931c8b680ae898975742fd22c1241ac8badb8f180d'}
 table_of_contents:
 - ref:
     seq: 1
@@ -39,7 +40,4 @@ table_of_contents:
   label: 金剛般若波羅蜜經
   type: juan
   level: 1
-hash: sha256:7e4181d10be3d0c8a1d470fc6160d002ded8456621c3b9f605dcc5165cf6ca1d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:65cc826484de06bd87ed0e229c70ebc9cc9026eecec6a79fdafc191d496429eb
